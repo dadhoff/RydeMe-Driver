@@ -1,0 +1,13 @@
+# TKHOR Mods • RydeMe Driver 0.1.1 Beta • 10105
+
+© 2026 TKHOR Mods. Авторские условия для собственных материалов RydeMe Driver
+
+Разрешается бесплатное личное использование мода. Чтобы поделиться модом, давайте ссылку на страницу автора https://boosty.to/tkhor_mods или на оригинальную публикацию. Для перепубликации, продажи, включения в сборки или распространения изменённых версий оригинальных материалов TKHOR Mods требуется разрешение автора.
+
+Эти условия относятся только к собственным материалам TKHOR Mods. На код OberDriver и его части распространяется лицензия MIT из LICENSE-OberDriver.txt. Эти условия не ограничивают права, предоставленные MIT. Сторонние материалы и товарные знаки принадлежат их владельцам. Проект неофициальный.
+
+English
+
+Free personal use is permitted. Please share the author's page https://boosty.to/tkhor_mods or the original release link. Rehosting, selling, bundling or distributing modified versions of original TKHOR Mods material requires the author's permission.
+
+These terms cover only original TKHOR Mods material. OberDriver code and portions thereof remain under the MIT license in LICENSE-OberDriver.txt. Nothing here restricts rights granted under MIT. Third-party assets and trademarks belong to their respective owners. This is an unofficial fan project.
