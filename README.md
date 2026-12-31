@@ -1,12 +1,14 @@
-![RydeMe Driver](screens/pickup.jpg)
+![RydeMe Driver](cover.png)
 
 [Download installer · Установщик](https://github.com/dadhoff/RydeMe-Driver/releases/latest/download/RydeMe-Setup.exe) · [Manual install · ZIP](https://github.com/dadhoff/RydeMe-Driver/releases/latest) · [Installation guide · Инструкция](https://github.com/dadhoff/RydeMe-Driver/releases/latest/download/README-RydeMe.md)
 
-[English interface](screens/EN.jpg) · [Русский интерфейс](screens/RU.jpg)
+[Pickup · Подача](screens/pickup.jpg) · [English interface](screens/EN.jpg) · [Русский интерфейс](screens/RU.jpg)
 
 # RydeMe Driver — Ride-Hailing Career for GTA VI | 0.1.1 Beta
 
 **Short description**
+
+We wanted RydeMe to feel at home on your character’s phone. What we love about Rockstar’s worlds is the humor in everyday details, right down to the review a passenger leaves after one sharp turn.
 
 Turn a drive across Vice City into a paid shift. Accept fares on your in-game phone, pick up passengers and build a reputation behind the wheel.
 
@@ -41,6 +43,8 @@ Support development — https://boosty.to/tkhor_mods
 # RydeMe Driver — работа в такси для GTA VI | 0.1.1 Beta
 
 **Коротко**
+
+Мы хотели, чтобы RydeMe выглядел на телефоне героя так, словно всегда там был. В играх Rockstar мы любим юмор в повседневных мелочах. Поэтому после особенно резкого поворота пассажир может оставить отзыв «Счёт за химчистку куда слать?»
 
 Преврати обычную поездку по Вайс-Сити в рабочую смену. Бери заказы через телефон, забирай пассажиров и зарабатывай на поездках. У каждого клиента своё мнение о твоём вождении.
 
