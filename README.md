@@ -4,7 +4,7 @@
 
 [Pickup · Подача](screens/pickup.jpg) · [English interface](screens/EN.jpg) · [Русский интерфейс](screens/RU.jpg)
 
-# RydeMe Driver — Ride-Hailing Career for GTA VI | 0.1.1 Beta
+# RydeMe Driver — Ride-Hailing Career for GTA VI | 0.1.2 Beta
 
 **Short description**
 
@@ -26,7 +26,7 @@ RydeMe Driver adds a ride-hailing job to GTA VI story mode. Open the app on your
 
 **Installation**
 
-Windows, single-player story mode. Test environment — Vodka Continued 1.1.4 with VISE 1.2.1. Game and loader sold or distributed separately. English and Russian UI.
+Windows, single-player story mode. Test environment — Vodka Continued 1.1.5 with VISE 1.2.6. Game and loader sold or distributed separately. English and Russian UI.
 
 Close the game and back up your saves. Choose one installation method. Confirm the destination in the installer or merge the ZIP’s scripts folder into %LOCALAPPDATA%\VODKA\scripts. Open RydeMe Driver on the in-game phone. Use arrow keys to navigate, left click to select and right click to go back. Switch to English under Профиль → Настройки → Язык.
 
@@ -40,7 +40,7 @@ Created by TKHOR. Based on OberDriver by Armaku, MIT license included. Unofficia
 Support development — https://boosty.to/tkhor_mods
 
 ---
-# RydeMe Driver — работа в такси для GTA VI | 0.1.1 Beta
+# RydeMe Driver — работа в такси для GTA VI | 0.1.2 Beta
 
 **Коротко**
 
@@ -62,7 +62,7 @@ RydeMe Driver добавляет в сюжетный режим GTA VI рабо�
 
 **Установка**
 
-Windows, одиночный сюжетный режим. Тестовая конфигурация — Vodka Continued 1.1.4 и VISE 1.2.1. Игра и загрузчик в комплект не входят. Интерфейс на русском и английском.
+Windows, одиночный сюжетный режим. Тестовая конфигурация — Vodka Continued 1.1.5 и VISE 1.2.6. Игра и загрузчик в комплект не входят. Интерфейс на русском и английском.
 
 Закрой игру и сделай резервную копию сохранений. Используй один способ установки. В установщике проверь выбранную папку либо вручную объедини папку scripts из ZIP с %LOCALAPPDATA%\VODKA\scripts. После запуска открой RydeMe Driver в игровом телефоне. Стрелки перемещают выбор, ЛКМ подтверждает, ПКМ возвращает назад.
 
